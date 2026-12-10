@@ -6,14 +6,15 @@
 <meta name="robots" content="noindex, nofollow">
 <title>한우리 합창단 악보집</title>
 
-<!-- 홈 화면 앱처럼 보이게 하는 설정 -->
+<!-- PWA 앱 설치 설정 (크롬 · 삼성 인터넷 · 아이폰 Safari) -->
+<link rel="manifest" href="./manifest.json">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="한우리 합창단 악보집">
+<meta name="apple-mobile-web-app-title" content="한우리 악보집">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#183158">
-<link rel="icon" type="image/png" href="data:image/png;base64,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">
-<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
 
 <style>
   :root {
@@ -179,6 +180,170 @@
   @keyframes fadeIn {
     from { opacity: 0; transform: translateY(4px); }
     to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ================= PWA INSTALL BANNER ================= */
+  .install-banner {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: linear-gradient(135deg, #edf4ff 0%, #f3f0ff 100%);
+    border: 1.5px solid #b6cefd;
+    border-radius: 15px;
+    padding: 12px 13px;
+    margin-bottom: 12px;
+    box-shadow: 0 3px 10px rgba(31, 95, 214, 0.08);
+  }
+
+  .install-banner.visible {
+    display: flex;
+  }
+
+  .install-banner-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .install-banner-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: var(--primary);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .install-banner-text strong {
+    display: block;
+    font-size: 14px;
+    color: #111827;
+    line-height: 1.3;
+  }
+
+  .install-banner-text span {
+    display: block;
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.35;
+    margin-top: 1px;
+  }
+
+  .install-cta-btn {
+    appearance: none;
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 9px 13px;
+    border-radius: 10px;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    box-shadow: 0 2px 6px rgba(31, 95, 214, 0.25);
+  }
+
+  .install-cta-btn:active {
+    transform: scale(0.97);
+  }
+
+  /* Install Fallback Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.56);
+    display: none;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 16px;
+    z-index: 120;
+  }
+
+  .modal-backdrop.open {
+    display: flex;
+  }
+
+  .modal-sheet {
+    width: 100%;
+    max-width: 460px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 20px 18px 18px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.25);
+    animation: slideUp 0.2s ease-out;
+  }
+
+  @keyframes slideUp {
+    from { transform: translateY(18px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+
+  .modal-head h3 {
+    font-size: 17px;
+    font-weight: 800;
+    color: #111827;
+  }
+
+  .modal-close {
+    appearance: none;
+    border: none;
+    background: #f1f5f9;
+    color: #475569;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .modal-body {
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.6;
+  }
+
+  .modal-steps {
+    list-style: none;
+    margin: 12px 0 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .modal-steps li {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 9px 11px;
+    font-size: 13.8px;
+  }
+
+  .modal-ok-btn {
+    width: 100%;
+    border: none;
+    background: var(--navy-1);
+    color: #fff;
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 800;
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
   }
 
   /* ================= TAB 1: CONCERT SONGBOOK ================= */
@@ -658,7 +823,7 @@
     border: 1px solid var(--border);
   }
 
-  /* Toast Notification for Pending Songs */
+  /* Toast Notification */
   .toast {
     position: fixed;
     left: 50%;
@@ -677,7 +842,7 @@
     opacity: 0;
     pointer-events: none;
     transition: opacity 0.2s, transform 0.2s;
-    z-index: 100;
+    z-index: 150;
     line-height: 1.45;
   }
 
@@ -1178,7 +1343,22 @@
   }
   .note-box strong { color: #5c3a00; }
 
-  .os-grid { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+  .step-install-btn {
+    width: 100%;
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 800;
+    padding: 13px;
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 4px 0 12px;
+    box-shadow: 0 3px 10px rgba(31, 95, 214, 0.22);
+  }
+
+  .os-grid { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
   .os-card { background: #f8fafc; border: 1px solid #dbe2ec; border-radius: 12px; padding: 13px 14px; }
   .os-title { font-size: 15px; font-weight: 800; color: #111827; margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
   .os-badge { font-size: 11.5px; font-weight: 800; padding: 2px 7px; border-radius: 6px; background: #1e293b; color: #fff; }
@@ -1251,6 +1431,26 @@
 
   <!-- ==================== TAB 1: 악보 목록 ==================== -->
   <section id="panelSongs" class="tab-panel active" role="tabpanel">
+
+    <!-- 원클릭 앱 설치 배너 (이미 앱으로 실행 중이면 자동 숨김) -->
+    <div class="install-banner" id="installBanner">
+      <div class="install-banner-left">
+        <div class="install-banner-icon" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+        </div>
+        <div class="install-banner-text">
+          <strong id="installBannerTitle">홈 화면에 앱으로 추가하기</strong>
+          <span id="installBannerDesc">터치 한 번으로 최신 악보집을 바로 여세요</span>
+        </div>
+      </div>
+      <button type="button" class="install-cta-btn" id="installBtn" onclick="handleInstallClick()">
+        앱 추가
+      </button>
+    </div>
 
     <!-- 상태 안내 + 연습 가능만 보기 필터 -->
     <div class="status-bar">
@@ -1774,11 +1974,26 @@
         </div>
       </div>
 
+      <button type="button" class="step-install-btn" id="stepInstallBtn" onclick="handleInstallClick()">
+        📲 지금 바로 홈 화면에 앱 추가하기
+      </button>
+
       <div class="note-box" style="margin-top:4px; margin-bottom:12px;">
-        <strong>⚠️ 꼭 먼저 해주세요!</strong> 카카오톡 내부 화면에서는 ‘홈 화면에 추가’가 보이지 않습니다. 반드시 <strong>기본 인터넷 브라우저로 연 뒤</strong> 진행해 주세요.
+        <strong>⚠️ 참고:</strong> 카카오톡 내부 화면에서는 ‘홈 화면에 추가’가 보이지 않습니다. 반드시 <strong>기본 인터넷 브라우저(Chrome · 삼성 인터넷 · Safari)로 연 뒤</strong> 진행해 주세요.
       </div>
 
       <div class="os-grid">
+        <div class="os-card">
+          <div class="os-title">
+            <span class="os-badge android">안드로이드</span> Chrome · 삼성 인터넷
+          </div>
+          <ol class="os-steps">
+            <li><span class="n">1.</span>위 파란색 <strong>앱 추가 버튼</strong>을 누르면 바로 설치 팝업이 뜹니다.</li>
+            <li><span class="n">2.</span><strong>Chrome:</strong> 우측 상단 <strong>점 세 개(⋮) → 홈 화면에 추가 → 설치</strong></li>
+            <li><span class="n">3.</span><strong>삼성 인터넷:</strong> 주소창의 <strong>다운로드(↓) 아이콘</strong> 또는 하단 <strong>줄 세 개(≡) → 현재 페이지 추가 → 홈 화면</strong></li>
+          </ol>
+        </div>
+
         <div class="os-card">
           <div class="os-title">
             <span class="os-badge">아이폰</span> Safari 기준
@@ -1787,17 +2002,6 @@
             <li><span class="n">1.</span>카톡에서 링크를 연 뒤 우측 하단 <strong>공유/메뉴 버튼 → Safari로 열기</strong></li>
             <li><span class="n">2.</span>Safari 하단 <strong>공유 버튼(네모 위 화살표)</strong> 선택 <span style="color:#64748b; font-size:13px;">(안 보이면 ⋯ 클릭)</span></li>
             <li><span class="n">3.</span>아래로 내려 <strong>홈 화면에 추가 → 추가</strong> 누르면 완료!</li>
-          </ol>
-        </div>
-
-        <div class="os-card">
-          <div class="os-title">
-            <span class="os-badge android">안드로이드</span> Chrome · 삼성 인터넷
-          </div>
-          <ol class="os-steps">
-            <li><span class="n">1.</span>카톡에서 링크를 연 뒤 우측 상단 <strong>점 세 개(⋮) → 다른 브라우저로 열기</strong></li>
-            <li><span class="n">2.</span><strong>Chrome:</strong> 우측 상단 <strong>점 세 개(⋮) → 홈 화면에 추가 → 설치(또는 추가)</strong></li>
-            <li><span class="n">3.</span><strong>삼성 인터넷:</strong> 우측 하단 <strong>줄 세 개(≡) → 현재 페이지 추가 → 홈 화면</strong></li>
           </ol>
         </div>
       </div>
@@ -1822,20 +2026,24 @@
 
 </main>
 
-<!-- 업로드 예정 곡 터치 시 하단 안내 토스트 -->
+<!-- 설치 안내 팝업 모달 (iOS / 수동 안내용) -->
+<div class="modal-backdrop" id="installModal" onclick="if(event.target===this) closeInstallModal()">
+  <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+    <div class="modal-head">
+      <h3 id="installModalTitle">홈 화면에 앱 추가 안내</h3>
+      <button type="button" class="modal-close" onclick="closeInstallModal()" aria-label="닫기">✕</button>
+    </div>
+    <div class="modal-body" id="installModalBody"></div>
+    <button type="button" class="modal-ok-btn" onclick="closeInstallModal()">확인</button>
+  </div>
+</div>
+
+<!-- 하단 안내 토스트 -->
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
   /* =========================================================================
      🎵 한우리 합창단 악보집 관리 영역 — 새 공연·곡을 추가할 때 여기만 수정하세요!
-     =========================================================================
-     [규칙 안내]
-     1. 순서 번호(01, 02, 03...)는 아래 적힌 순서대로 공연마다 자동 부여됩니다.
-     2. url 에 Soundslice 링크를 넣으면 -> 자동으로 [▶ 연습] 버튼(파란색) 활성화!
-     3. url 을 빈칸("")으로 두면       -> 자동으로 [⏳ 업로드예정] 아이콘(회색 점선) 표시!
-        (schedule 에 안내 문구를 적을 수 있습니다.)
-     4. isNew: true 를 넣으면 곡 위에 작은 [NEW] 배지가 붙습니다.
-     5. stages 배열로 정기공연 Stage 1, Stage 2 구조를 그대로 표현할 수 있습니다.
      ========================================================================= */
   const SONGBOOK_CONFIG = {
     appTitle: "한우리 합창단 악보집",
@@ -1920,6 +2128,147 @@
       }
     ]
   };
+
+  /* =========================================================================
+     PWA 서비스 워커 등록 & 원클릭 설치 팝업 로직
+     ========================================================================= */
+  let deferredPrompt = null;
+  const installBanner = document.getElementById("installBanner");
+  const installBannerTitle = document.getElementById("installBannerTitle");
+  const installBannerDesc = document.getElementById("installBannerDesc");
+  const installBtn = document.getElementById("installBtn");
+  const stepInstallBtn = document.getElementById("stepInstallBtn");
+  const installModal = document.getElementById("installModal");
+  const installModalTitle = document.getElementById("installModalTitle");
+  const installModalBody = document.getElementById("installModalBody");
+
+  const ua = navigator.userAgent || "";
+  const isKakao = /KAKAOTALK/i.test(ua);
+  const isIOS = /iPad|iPhone|iPod/.test(ua) && !window.MSStream;
+  const isSamsungBrowser = /SamsungBrowser/i.test(ua);
+  const isStandalone =
+    window.matchMedia("(display-mode: standalone)").matches ||
+    window.navigator.standalone === true;
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    });
+  }
+
+  function updateInstallUI() {
+    if (isStandalone) {
+      installBanner.classList.remove("visible");
+      if (stepInstallBtn) stepInstallBtn.style.display = "none";
+      return;
+    }
+
+    installBanner.classList.add("visible");
+
+    if (isKakao) {
+      installBannerTitle.textContent = "기본 브라우저로 열어 앱 추가";
+      installBannerDesc.textContent = "카톡 화면에서는 설치 창이 안 떠요";
+      installBtn.textContent = "브라우저 열기";
+    } else if (deferredPrompt) {
+      installBannerTitle.textContent = "홈 화면에 앱으로 바로 설치";
+      installBannerDesc.textContent = "버튼을 누르면 설치 팝업이 바로 뜹니다";
+      installBtn.textContent = "바로 설치";
+    } else if (isIOS) {
+      installBannerTitle.textContent = "아이폰 홈 화면에 추가하기";
+      installBannerDesc.textContent = "Safari 공유 버튼으로 5초 만에 완료";
+      installBtn.textContent = "방법 보기";
+    } else {
+      installBannerTitle.textContent = "홈 화면에 앱으로 추가하기";
+      installBannerDesc.textContent = "터치 한 번으로 최신 악보집을 바로 여세요";
+      installBtn.textContent = "앱 추가";
+    }
+  }
+
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    updateInstallUI();
+  });
+
+  window.addEventListener("appinstalled", () => {
+    deferredPrompt = null;
+    installBanner.classList.remove("visible");
+    if (stepInstallBtn) stepInstallBtn.style.display = "none";
+    showToast("✅ 홈 화면에 '한우리 합창단 악보집' 앱이 추가되었습니다!");
+  });
+
+  async function handleInstallClick() {
+    if (isStandalone) {
+      showToast("이미 앱으로 실행 중입니다!");
+      return;
+    }
+
+    // 1. 카카오톡 인앱 브라우저 → 외부 브라우저로 자동 전환
+    if (isKakao) {
+      const targetUrl = encodeURIComponent(window.location.href);
+      window.location.href = "kakaotalk://web/openExternal?url=" + targetUrl;
+      return;
+    }
+
+    // 2. Chrome · 삼성 인터넷 등 설치 팝업 즉시 호출
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      const { outcome } = await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      if (outcome === "accepted") {
+        showToast("설치를 진행하고 있습니다...");
+      }
+      updateInstallUI();
+      return;
+    }
+
+    // 3. 아이폰 Safari 안내 모달
+    if (isIOS) {
+      openInstallModal(
+        "아이폰 홈 화면에 추가하기",
+        `아이폰은 아래 순서로 한 번만 추가해 주세요.
+        <ol class="modal-steps">
+          <li><strong>1.</strong> Safari 화면 아래의 <strong>공유 버튼(네모 위 화살표)</strong>을 누르세요.</li>
+          <li><strong>2.</strong> 메뉴를 아래로 내려 <strong>‘홈 화면에 추가’</strong>를 선택하세요.</li>
+          <li><strong>3.</strong> 우측 상단 <strong>‘추가’</strong>를 누르면 바탕화면에 앱 아이콘이 생깁니다.</li>
+        </ol>`
+      );
+      return;
+    }
+
+    // 4. 안드로이드에서 팝업 대기 전이거나 이미 설치된 경우 수동 안내
+    if (isSamsungBrowser) {
+      openInstallModal(
+        "삼성 인터넷에서 앱 추가하기",
+        `주소창 또는 하단 메뉴에서 바로 추가할 수 있습니다.
+        <ol class="modal-steps">
+          <li><strong>방법 1:</strong> 상단 주소창 오른쪽의 <strong>다운로드(↓) 아이콘</strong>을 눌러 설치</li>
+          <li><strong>방법 2:</strong> 우측 하단 <strong>줄 세 개(≡) → 현재 페이지 추가 → 홈 화면</strong> 선택</li>
+        </ol>`
+      );
+    } else {
+      openInstallModal(
+        "크롬에서 앱 추가하기",
+        `이미 설치되어 있거나 팝업이 잠시 숨겨진 상태입니다. 아래 메뉴로 바로 추가할 수 있습니다.
+        <ol class="modal-steps">
+          <li><strong>1.</strong> 우측 상단 <strong>점 세 개(⋮)</strong> 메뉴를 누르세요.</li>
+          <li><strong>2.</strong> 아래로 내려 <strong>‘앱 설치’</strong> 또는 <strong>‘홈 화면에 추가’</strong>를 선택하세요.</li>
+        </ol>`
+      );
+    }
+  }
+
+  function openInstallModal(title, htmlBody) {
+    installModalTitle.textContent = title;
+    installModalBody.innerHTML = htmlBody;
+    installModal.classList.add("open");
+  }
+
+  function closeInstallModal() {
+    installModal.classList.remove("open");
+  }
+
+  updateInstallUI();
 
   /* =========================================================================
      화면 렌더링 · 필터 · 접기/펼치기 · 토스트 로직
