@@ -762,7 +762,7 @@
     text-align: center;
   }
 
-  /* Helper Banners */
+  /* Helper Banner */
   .helper-card {
     background: #ffffff;
     border: 1.5px dashed #bfd4fc;
@@ -801,16 +801,6 @@
     border-radius: 10px;
     white-space: nowrap;
     flex-shrink: 0;
-  }
-
-  .mini-notice {
-    margin-top: 10px;
-    background: #eef4ff;
-    border-radius: 12px;
-    padding: 11px 13px;
-    font-size: 12.8px;
-    color: #264069;
-    line-height: 1.55;
   }
 
   .empty-state {
@@ -1343,30 +1333,6 @@
   }
   .note-box strong { color: #5c3a00; }
 
-  .step-install-btn {
-    width: 100%;
-    border: none;
-    background: var(--primary);
-    color: #fff;
-    font-family: inherit;
-    font-size: 14.5px;
-    font-weight: 800;
-    padding: 13px;
-    border-radius: 12px;
-    cursor: pointer;
-    margin: 4px 0 12px;
-    box-shadow: 0 3px 10px rgba(31, 95, 214, 0.22);
-  }
-
-  .os-grid { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
-  .os-card { background: #f8fafc; border: 1px solid #dbe2ec; border-radius: 12px; padding: 13px 14px; }
-  .os-title { font-size: 15px; font-weight: 800; color: #111827; margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
-  .os-badge { font-size: 11.5px; font-weight: 800; padding: 2px 7px; border-radius: 6px; background: #1e293b; color: #fff; }
-  .os-badge.android { background: #15803d; }
-  .os-steps { list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #2d3748; }
-  .os-steps li { padding-left: 18px; position: relative; }
-  .os-steps li span.n { position: absolute; left: 0; font-weight: 800; color: var(--primary); }
-
   .tips-card {
     background: #fffbeb; border: 1.5px solid #f5d26b; border-radius: 18px; padding: 18px 16px; margin-bottom: 14px;
   }
@@ -1382,7 +1348,7 @@
   }
 
   .footer {
-    text-align: center; font-size: 13px; color: var(--muted); padding: 10px 12px 12px;
+    text-align: center; font-size: 13px; color: var(--muted); padding: 14px 12px 12px;
   }
 
   @media (max-width: 375px) {
@@ -1478,13 +1444,9 @@
     <div class="helper-card" onclick="switchTab('guide')" role="button" tabindex="0">
       <div class="helper-text">
         <strong>Soundslice 사용법이 헷갈리시나요?</strong>
-        <span>내 파트 키우기 · MR 전환 · MP3 저장 · 홈화면 추가</span>
+        <span>내 파트 키우기 · MR 전환 · MP3 저장</span>
       </div>
       <span class="helper-btn">사용법 →</span>
-    </div>
-
-    <div class="mini-notice">
-      <strong>💡 앱처럼 꺼내 쓰기:</strong> 이 페이지를 휴대폰 <strong>홈 화면에 추가</strong>해 두시면, 새 악보가 올라올 때마다 별도 설치 없이 아이콘 하나로 최신 악보를 바로 열 수 있습니다. <a href="javascript:void(0)" onclick="openGuideSection('step6')" style="color:var(--primary); font-weight:800; text-decoration:underline;">추가 방법 보기</a>
     </div>
 
     <footer class="footer">
@@ -1506,7 +1468,6 @@
       <a href="#step3">③ 재생·속도</a>
       <a href="#step4">④ 악보↔MR</a>
       <a href="#step5">⑤ MP3 저장</a>
-      <a href="#step6">⑥ 홈화면 추가</a>
     </nav>
 
     <!-- OVERVIEW -->
@@ -1964,49 +1925,6 @@
       </div>
     </section>
 
-    <!-- STEP 6: ADD TO HOME SCREEN -->
-    <section class="card" id="step6">
-      <div class="card-head">
-        <div class="step-circle">6</div>
-        <div>
-          <h2>‘한우리 합창단 악보집’ 홈 화면에 앱처럼 추가하기</h2>
-          <div class="card-sub">한 번만 추가해 두면 새 곡이 올라와도 아이콘 하나로 바로 엽니다.</div>
-        </div>
-      </div>
-
-      <button type="button" class="step-install-btn" id="stepInstallBtn" onclick="handleInstallClick()">
-        📲 지금 바로 홈 화면에 앱 추가하기
-      </button>
-
-      <div class="note-box" style="margin-top:4px; margin-bottom:12px;">
-        <strong>⚠️ 참고:</strong> 카카오톡 내부 화면에서는 ‘홈 화면에 추가’가 보이지 않습니다. 반드시 <strong>기본 인터넷 브라우저(Chrome · 삼성 인터넷 · Safari)로 연 뒤</strong> 진행해 주세요.
-      </div>
-
-      <div class="os-grid">
-        <div class="os-card">
-          <div class="os-title">
-            <span class="os-badge android">안드로이드</span> Chrome · 삼성 인터넷
-          </div>
-          <ol class="os-steps">
-            <li><span class="n">1.</span>위 파란색 <strong>앱 추가 버튼</strong>을 누르면 바로 설치 팝업이 뜹니다.</li>
-            <li><span class="n">2.</span><strong>Chrome:</strong> 우측 상단 <strong>점 세 개(⋮) → 홈 화면에 추가 → 설치</strong></li>
-            <li><span class="n">3.</span><strong>삼성 인터넷:</strong> 주소창의 <strong>다운로드(↓) 아이콘</strong> 또는 하단 <strong>줄 세 개(≡) → 현재 페이지 추가 → 홈 화면</strong></li>
-          </ol>
-        </div>
-
-        <div class="os-card">
-          <div class="os-title">
-            <span class="os-badge">아이폰</span> Safari 기준
-          </div>
-          <ol class="os-steps">
-            <li><span class="n">1.</span>카톡에서 링크를 연 뒤 우측 하단 <strong>공유/메뉴 버튼 → Safari로 열기</strong></li>
-            <li><span class="n">2.</span>Safari 하단 <strong>공유 버튼(네모 위 화살표)</strong> 선택 <span style="color:#64748b; font-size:13px;">(안 보이면 ⋯ 클릭)</span></li>
-            <li><span class="n">3.</span>아래로 내려 <strong>홈 화면에 추가 → 추가</strong> 누르면 완료!</li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
     <!-- TIPS -->
     <section class="tips-card">
       <h2>🚨 소리가 안 나거나 불편할 때 체크!</h2>
@@ -2137,7 +2055,6 @@
   const installBannerTitle = document.getElementById("installBannerTitle");
   const installBannerDesc = document.getElementById("installBannerDesc");
   const installBtn = document.getElementById("installBtn");
-  const stepInstallBtn = document.getElementById("stepInstallBtn");
   const installModal = document.getElementById("installModal");
   const installModalTitle = document.getElementById("installModalTitle");
   const installModalBody = document.getElementById("installModalBody");
@@ -2159,7 +2076,6 @@
   function updateInstallUI() {
     if (isStandalone) {
       installBanner.classList.remove("visible");
-      if (stepInstallBtn) stepInstallBtn.style.display = "none";
       return;
     }
 
@@ -2193,7 +2109,6 @@
   window.addEventListener("appinstalled", () => {
     deferredPrompt = null;
     installBanner.classList.remove("visible");
-    if (stepInstallBtn) stepInstallBtn.style.display = "none";
     showToast("✅ 홈 화면에 '한우리 합창단 악보집' 앱이 추가되었습니다!");
   });
 
@@ -2472,14 +2387,6 @@
     btnGuide.setAttribute("aria-selected", String(!isSongs));
 
     window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-
-  function openGuideSection(sectionId) {
-    switchTab("guide");
-    setTimeout(() => {
-      const el = document.getElementById(sectionId);
-      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-    }, 80);
   }
 
   searchInput.addEventListener("input", (e) => renderSongbook(e.target.value));
